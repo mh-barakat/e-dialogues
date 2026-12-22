@@ -1,0 +1,42 @@
+1
+00:00:00,340 --> 00:00:03,860
+I want to improve
+my English pronunciation.
+
+2
+00:00:04,540 --> 00:00:06,600
+What difficulty do you face?
+
+3
+00:00:07,200 --> 00:00:10,000
+I find some sounds difficult.
+
+4
+00:00:10,520 --> 00:00:12,920
+You could use the school's language app.
+
+5
+00:00:13,400 --> 00:00:15,000
+How does it work?
+
+6
+00:00:15,900 --> 00:00:19,312
+It lets you record your voice
+and compare it with a model.
+
+7
+00:00:20,020 --> 00:00:22,000
+How often should I practice?
+
+8
+00:00:23,080 --> 00:00:26,000
+You should practice
+for 15 minutes every day.
+
+9
+00:00:26,880 --> 00:00:28,880
+Can you show me how to open it?
+
+10
+00:00:30,280 --> 00:00:32,162
+Sure, let me show you right now.

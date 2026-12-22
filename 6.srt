@@ -1,0 +1,28 @@
+1
+00:00:00,320 --> 00:00:03,700
+What were you doing at 8pm last night?
+
+2
+00:00:04,100 --> 00:00:08,080
+I was revising Unit 1
+when my friend called me.
+
+3
+00:00:08,420 --> 00:00:11,640
+What did you do after school yesterday?
+
+4
+00:00:12,000 --> 00:00:14,580
+I visited the museum with my cousin.
+
+5
+00:00:15,500 --> 00:00:18,600
+Were you studying when the power went out?
+
+6
+00:00:19,440 --> 00:00:20,700
+Yes, I was.
+
+7
+00:00:21,200 --> 00:00:23,435
+I was reading about ancient monuments.

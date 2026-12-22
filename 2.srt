@@ -1,0 +1,45 @@
+1
+00:00:00,200 --> 00:00:02,729
+Our school is starting
+a first -aid course.
+
+2
+00:00:03,360 --> 00:00:04,540
+When does it start?
+
+3
+00:00:05,000 --> 00:00:06,960
+It starts next Monday.
+
+4
+00:00:07,520 --> 00:00:08,780
+Who will train us?
+
+5
+00:00:09,080 --> 00:00:11,280
+A trained nurse will train us.
+
+6
+00:00:11,560 --> 00:00:13,240
+What will we learn first?
+
+7
+00:00:13,780 --> 00:00:17,960
+We will learn basic emergency
+steps to help an injured person.
+
+8
+00:00:18,520 --> 00:00:19,755
+I would like to join.
+
+9
+00:00:19,780 --> 00:00:22,015
+Can you send me the registration form?
+
+10
+00:00:22,320 --> 00:00:22,800
+Sure.
+
+11
+00:00:22,800 --> 00:00:24,741
+I will send it to you right away.

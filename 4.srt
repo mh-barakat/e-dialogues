@@ -1,0 +1,40 @@
+1
+00:00:00,260 --> 00:00:05,200
+Our club wants to repair broken school
+chairs instead of throwing them away.
+
+2
+00:00:06,300 --> 00:00:07,476
+Where will you work?
+
+3
+00:00:08,520 --> 00:00:10,638
+We will work in the school workshop.
+
+4
+00:00:11,680 --> 00:00:13,720
+Who will supervise you?
+
+5
+00:00:14,420 --> 00:00:17,140
+The technology teacher will supervise us.
+
+6
+00:00:17,820 --> 00:00:19,520
+What tools should I bring?
+
+7
+00:00:20,800 --> 00:00:23,035
+You can bring a hammer and some nails.
+
+8
+00:00:23,860 --> 00:00:25,520
+I can also bring some paint.
+
+9
+00:00:26,700 --> 00:00:27,500
+That's great.
+
+10
+00:00:28,080 --> 00:00:29,492
+Thank you for your help.
