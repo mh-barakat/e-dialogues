@@ -2693,5 +2693,27 @@
 
     document.addEventListener(`DOMContentLoaded`, initApp);
   </script>
+<div style="text-align:center;font-family:Arial,sans-serif;font-size:15px;color:#64748b">
+  Views: <span id="viewsCount">...</span>
+</div>
+  <script>
+(function(){
+  fetch("https://xsmipckvjzatmhyrzwko.supabase.co/rest/v1/rpc/increment_views", {
+    method: "POST",
+    headers: {
+      "apikey": "sb_publishable_A-ghJVy-Buf6X0GpWJlUQw_g62qNXfy",
+      "Content-Type": "application/json"
+    },
+    body: "{}"
+  })
+  .then(function(r){ return r.json(); })
+  .then(function(n){
+    document.getElementById("viewsCount").textContent = n;
+  })
+  .catch(function(){
+    document.getElementById("viewsCount").textContent = "";
+  });
+})();
+</script>
 </body>
 </html>
