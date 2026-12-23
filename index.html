@@ -2692,12 +2692,20 @@
     }
 
     document.addEventListener(`DOMContentLoaded`, initApp);
-  </script>
-<div style="text-align:center;font-family:Arial,sans-serif;font-size:15px;color:#64748b">
-  Views: <span id="viewsCount">...</span>
-</div>
   <script>
 (function(){
+  var el = document.getElementById("viewsCount");
+  var counted = false;
+  try { counted = sessionStorage.getItem("viewsCounted") === "1"; } catch(e){}
+  if (counted) {
+    fetch("https://xsmipckvjzatmhyrzwko.supabase.co/rest/v1/page_views?id=eq.1&select=views", {
+      headers: { "apikey": "sb_publishable_A-ghJVy-Buf6X0GpWJlUQw_g62qNXfy" }
+    })
+    .then(function(r){ return r.json(); })
+    .then(function(rows){ el.textContent = rows[0].views; })
+    .catch(function(){ el.textContent = ""; });
+    return;
+  }
   fetch("https://xsmipckvjzatmhyrzwko.supabase.co/rest/v1/rpc/increment_views", {
     method: "POST",
     headers: {
@@ -2708,11 +2716,10 @@
   })
   .then(function(r){ return r.json(); })
   .then(function(n){
-    document.getElementById("viewsCount").textContent = n;
+    el.textContent = n;
+    try { sessionStorage.setItem("viewsCounted", "1"); } catch(e){}
   })
-  .catch(function(){
-    document.getElementById("viewsCount").textContent = "";
-  });
+  .catch(function(){ el.textContent = ""; });
 })();
 </script>
 </body>
